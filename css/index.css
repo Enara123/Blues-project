@@ -1,83 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
-
-html {
-    overflow: scroll;
-    overflow-x: hidden;
-}
-::-webkit-scrollbar {
-    width: 0px;  /* Remove scrollbar space */
-    background: transparent;  /* Optional: just make scrollbar invisible */
-}
-
-body{
-	font-family:Merriweather,Italiana,sans-serif;
-	padding: 0;
-	margin: 0;
-}
-
-/*Global*/
-.container{
-	width: 83%;
-	margin:auto;
-	overflow: hidden;
-}
-
-ul{
-	list-style-type: none;
-	margin: 0;
-	padding: 0;
-}
-/*Header*/
-
-header{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-}
-
-header #branding{
-	float: left;
-}
-
-header #branding h1{
-	margin: 0;
-	font-weight:normal; 
-	font-size: 28px;
-	padding-top: 5px;
-	padding-bottom: 5px;
-}
-
-header #branding h1 a{
-	text-decoration: none;
-	color: #52ECDE;
-}
-
-header nav{
-	float: right;
-	margin-top: 10px;
-}
-
-header li{
-	display: inline;
-	padding: 0 38px 0 38px;
-}
-
-header li a {
-	color:#fff;
-	font-size: 16px;
-	text-decoration: none;
-}
-
-header a:hover{
-  color:#52ECDE;
-  font-weight:bold;
-}
-
 /* Main*/
-main{
-	padding: 1px;
-	background:url(../img/blues.png);
+main {
+    padding: 1px;
+    background-image: url('../img/blues.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /*Tagline*/
@@ -139,24 +66,13 @@ main{
 .button_1{
 	display: inline-block;
 	text-decoration: none;
-	background: #52ECDE;
+	background: var(--color-accent);
 	border-radius:6px;
 	color:#000;
 	padding: 15px 30px;
 	font-weight: bold;
 	font-size: 18px;
 	margin-top: 20px;
-}
-
-/*Footer*/
-
-footer{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-	text-align: center;
-	font-size: 16px;
 }
 
 .menu{
@@ -206,7 +122,7 @@ footer{
 	.active{
 		position: absolute;
 		display: block;
-		background:#0E2C35;
+		background: var(--color-navigation);
 		width: 100%;
 		left: 0px;
 		top: 79px;

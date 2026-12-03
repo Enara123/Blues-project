@@ -1,87 +1,14 @@
-@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
-
-html {
-    overflow: scroll;
-    overflow-x: hidden;
-}
-::-webkit-scrollbar {
-    width: 0px;  /* Remove scrollbar space */
-    background: transparent;  /* Optional: just make scrollbar invisible */
-}
-
-body{
-	font-family:Merriweather,Italiana,sans-serif;
-	padding: 0;
-	margin: 0;
-}
-
-/*Global*/
-.container{
-	width: 83%;
-	margin:auto;
-	overflow: hidden;
-}
-
-ul{
-	list-style-type: none;
-	margin: 0;
-	padding: 0;
-}
-
 .current{
-    color:#52ECDE;
-}
-/*Header*/
-
-header{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-}
-
-header li a {
-	color:#fff;
-	font-size: 16px;
-	text-decoration: none;
-}
-
-header li{
-	display: inline;
-	padding: 0 38px 0 38px;
-}
-
-header a:hover{
-  color:#52ECDE;
-  font-weight:bold;
-}
-  
-header #branding{
-	float: left;
-}
-
-header #branding h1{
-	margin: 0;
-	font-weight:normal; 
-	font-size: 28px;
-	padding-top: 5px;
-	padding-bottom: 5px;
-}
-
-header #branding h1 a{
-    text-decoration: none;
-    color: #fff;
-}
-
-header nav{
-	float: right;
-	margin-top: 10px;
+    color: var(--color-accent);
 }
 
 /* Main*/
 main{
 	padding: 1px;
 	background:url(../img/about.png) no-repeat 40%;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /*Tagline*/
@@ -125,17 +52,6 @@ main{
 	max-width: 512px;
 }
 
-/*Footer*/
-
-footer{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-	text-align: center;
-	font-size: 16px;
-}
-
 .menu{
 	display: none;
 	width:40px;
@@ -155,7 +71,7 @@ footer{
 	.active{
 		position: absolute;
 		display: block;
-		background:#0E2C35;
+		background: var(--color-navigation);
 		width: 100%;
 		left: 0px;
 		top: 79px;

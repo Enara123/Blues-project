@@ -1,85 +1,7 @@
-@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
-
-html {
-    overflow: scroll;
-    overflow-x: hidden;
-}
-::-webkit-scrollbar {
-    width: 0px;  /* Remove scrollbar space */
-    background: transparent;  /* Optional: just make scrollbar invisible */
-}
-
-body{
-	font-family:Merriweather,Italiana,sans-serif;
-	padding: 0;
-	margin: 0;
-}
-
-/*Global*/
-
-.container{
-	width: 83%;
-	margin:auto;
-	overflow: hidden;
-}
-
-ul{
-	list-style-type: none;
-	margin: 0;
-	padding: 0;
-}
-
 .current{
     color:#52ECDE;
 }
-/*Header*/
 
-header{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-}
-
-header li a {
-	color:#fff;
-	font-size: 16px;
-	text-decoration: none;
-}
-
-header li{
-	display: inline;
-	padding: 0 38px 0 38px;
-}
-
-header a:hover{
-  color:#52ECDE;
-  font-weight:bold;
-}
-  
-header #branding{
-	float: left;
-}
-
-header #branding h1{
-	margin: 0;
-	font-weight:normal; 
-	font-size: 28px;
-	padding-top: 5px;
-	padding-bottom: 5px;
-	line-height: 33px;
-}
-
-header #branding h1 a{
-    text-decoration: none;
-    color: #fff;
-}
-
-header nav{
-	float: right;
-	margin-top: 10px;
-}
 
 .menu{
 	display: none;
@@ -91,6 +13,9 @@ main{
     background:url(../img/tours.png);
 	min-height: 619px;
 	padding: 1px;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 
@@ -192,16 +117,6 @@ main{
 	font-family: Montserrat;
 	font-weight: normal;
 	font-size: 20px;
-}
-/*Footer*/
-
-footer{
-	background: #011F28;
-	min-height: 60px;
-	padding-top: 20px;
-	color: #fff;
-	text-align: center;
-	font-size: 16px;
 }
 
 @media(max-width:1330px){
@@ -365,7 +280,7 @@ footer{
 		flex-direction: column;
 		position: relative;
 		text-align: center;
-		color: white;
+		color: var(--color-white);
 	}
 
 	.box_2 img{

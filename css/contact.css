@@ -126,9 +126,9 @@ textarea{
 
 @media(max-width:1080px){
 
-	main{
-		background: url(../img/resp.png);
-	}
+	main {
+        background-image: url('../img/resp.png');
+    }
 	.container_1{
 		display: block;
 	}

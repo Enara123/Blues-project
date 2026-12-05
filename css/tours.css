@@ -1,0 +1,191 @@
+.menu{
+	display: none;
+	width:40px;
+	cursor:pointer;
+}
+
+main{
+    background:url(../img/tours.png);
+	min-height: 619px;
+	padding: 1px;
+	background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/*Tagline*/
+
+#tagline{
+    background: rgba(255, 255, 255, 0.87);
+	max-width: 768px;
+    overflow: hidden;
+	margin-top: 161px;
+	margin-left: 145px;
+    border-radius: 20px;
+}
+
+#tagline h4{
+    margin:55px auto 22px auto;
+    font-family: italiana;
+    font-weight: normal;
+    font-size: 60px;
+    text-align: center;        			
+}
+
+.descrip{
+	display: block;
+	max-width: 551.18px;
+    margin: 0px auto 66px auto; 
+	font-size: 18px;
+    text-align: center;
+}
+
+#boxes{
+	margin: 150px auto ;
+}
+
+.box{
+	display: grid;
+	grid-template-columns: 50% auto;
+}
+
+.float{
+	background: rgba(255, 255, 255, 0.35);
+}
+
+.margin{
+	overflow: hidden;
+	width: 80%;
+    margin: 80px auto;
+}
+.box img{
+	width: 100%;
+	height: auto;
+}
+
+.box h4{
+	color: #000;
+	font-weight: normal;
+	font-size: 34px;
+}
+
+.box p{
+	color: #000;
+	max-width: 430px;
+	font-family: Montserrat;
+	font-weight: normal;
+	font-size: 20px;
+}
+
+.float_2{
+	background: rgba(255, 255, 255, 0.35);
+}
+
+.margin_2{
+	overflow: hidden;
+	width: 80%;
+    margin: 60px auto;
+}
+
+.box_2{
+	display: grid;
+	grid-template-columns: auto 50% ;
+}
+
+.box_2 img{
+	width: 100%;
+	height: auto;
+}
+
+.box_2 h4{
+	color: #000;
+	font-weight: normal;
+	font-size: 34px;
+}
+
+.box_2 p{
+	float: left;
+	margin-top: 0px;
+	color: #000;
+	max-width: 430px;
+	font-family: Montserrat;
+	font-weight: normal;
+	font-size: 20px;
+}
+
+@media(max-width:1330px){
+	.float{
+		padding: 1px;
+	}
+
+	.margin{
+		margin: 50px auto;
+	}
+
+	.float_2{
+		padding: 1px;
+	}
+	.margin_2{
+		margin: 50px auto;
+	}
+}
+
+@media(max-width:1240px){
+	.margin{
+		margin: 30px auto;
+	}
+
+	.margin_2{
+		margin: 30px auto;
+	}
+}
+
+@media(max-width:1060px){
+	.margin{
+		margin: auto;
+	}
+
+	.margin_2{
+		margin: auto;
+	}
+
+	#tagline{
+		margin: 160px auto 50px auto;
+	}
+}
+
+@media(max-width:930px){
+	
+	.box h4{
+		font-size: 30px;
+	}
+
+	.box p{
+		font-size: 18px;
+	}
+
+	.box_2 h4{
+		font-size: 30px;
+		}
+	
+	.box_2 p{
+		font-size: 18px;
+	}
+
+}
+@media(max-width:785px){
+
+	.box h4{
+		margin-top: 30px;
+		margin-bottom: 15px;
+	}
+
+	.box_2 h4{
+		margin-top: 30px;
+		margin-bottom: 15px;
+	}
+}
+
+
+

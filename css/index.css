@@ -1,0 +1,162 @@
+/* Main*/
+main {
+    padding: 1px;
+    background-image: url('../img/blues.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/*Tagline*/
+#tagline{
+	display: block;
+	float: right;
+}
+#tagline p{
+	font-family: italiana;
+	font-size: 50px;
+	margin: 0px;		
+}
+
+.tag_box{
+	display: flex;
+	justify-content: center;
+	background: rgba(255, 255, 255, 0.76);
+	padding: 99px;
+	margin-top: 96px;
+	margin-right:100px ;
+	width: 435px;
+	border-radius: 20px;
+	overflow: hidden;
+}
+
+/*Introduction*/
+
+#intro{
+	padding: 1px;
+	background: rgba(255, 255, 255, 0.22);
+	min-height: 628px;
+	margin-top: 500px;
+	
+}
+
+.intro_box{
+	width: 83%;
+	margin:auto;
+	overflow: hidden;
+}
+
+#intro h3{
+	font-size: 38px;
+	color: #2F2F2F;
+	font-weight: bold;
+	margin-top:150px;
+}
+
+#intro p{
+	font-size: 22px;
+	max-width: 461px;
+}
+
+#intro img{
+	float:right;
+	margin: 168.34px 30px 0px 30px;
+}
+
+.button_1{
+	display: inline-block;
+	text-decoration: none;
+	background: var(--color-accent);
+	border-radius:6px;
+	color:#000;
+	padding: 15px 30px;
+	font-weight: bold;
+	font-size: 18px;
+	margin-top: 20px;
+}
+
+.menu{
+	display: none;
+	width:40px;
+	cursor:pointer;
+}
+
+
+/*Media Queries*/
+
+@media(max-width:1067px){
+
+	#intro img{
+		width:390px;
+	}
+
+}
+
+@media(max-width:980px){
+	#intro img{
+		display:none;
+	}
+
+	.intro_box{
+		margin-left: 100px;
+	}
+
+}
+
+
+@media(max-width:850px){
+		
+	#tagline{
+		margin-left: 90px;
+		float: none;
+	}
+
+	#intro{
+		margin-top: 90px;
+	}
+
+}
+
+@media(max-width:768px){
+
+	#tagline{
+		margin-left: 0px;
+	}
+
+	#tagline p{
+		margin: 100px auto;
+	}
+
+	.tag_box{
+		width: auto;
+		padding: 0px;
+		margin-right: 0px;
+		border-radius: 0px;
+	}
+
+	.intro_box{
+		margin-left: auto;
+	}
+	
+	#intro{
+		background:none;
+	}
+}
+
+
+@media(max-width:640px){
+
+	#tagline p{
+		font-size: 45px;
+	}
+
+
+	#intro h3{
+		font-size: 35px;
+	}
+
+	#intro p{
+		font-size: 18px;
+	}
+}
+

@@ -16,9 +16,16 @@
 				<div id="branding">
 					<h1><a href="index.html">Blues</a></h1>
 				</div>
-				<img src="./img/menu.svg" class="menu">
+				<button
+					class="menu"
+					type="button"
+					aria-label="Toggle navigation"
+					aria-expanded="false"
+					aria-controls="primary-navigation">
+					<img src="./img/menu.svg" alt="">
+				</button>
 				<nav>
-					<ul>
+					<ul id="primary-navigation">
 						<li><a href="about.html">About</a></li>
 						<li><a href="tours.html">Tours</a></li>
 						<li><a href="contact.html" class="current">Contact us</a></li>
@@ -74,22 +81,10 @@
 			</div>
 		</main>
 
-		<script>
-	        
-			(function() {
-				var menu = document.querySelector('ul'),
-					menulink = document.querySelector('img');
-				
-				menulink.addEventListener('click', function(e) {
-					menu.classList.toggle('active');
-					e.preventDefault();
-				});
-			})();
-		
-		</script>
-
 		<footer>
 			<p>Blues, copyroght © 2020</p>
 		</footer>
+
+		<script src="./js/script.js"></script>
 	</body>
 </html>

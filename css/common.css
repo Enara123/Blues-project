@@ -26,19 +26,29 @@ body {
 
 header {
     background: var(--color-primary);
-    min-height: 60px;
-    padding-top: 20px;
     color: var(--color-white);
+    position: relative;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 80px;
+    overflow: visible;
 }
 
 header ul {
-    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
     margin: 0;
     padding: 0;
 }
 
-header #branding {
-    float: left;
+header li {
+    padding: 0;
 }
 
 header #branding h1 {
@@ -51,16 +61,6 @@ header #branding h1 {
 header #branding h1 a {
     text-decoration: none;
     color: var(--color-white);
-}
-
-header nav {
-    float: right;
-    margin-top: 10px;
-}
-
-header li {
-    display: inline;
-    padding: 0 38px;
 }
 
 header li a {
@@ -95,13 +95,25 @@ footer {
     display: none;
     width: 40px;
     cursor: pointer;
+    border: none;
+    background: transparent;
+    padding: 0;
+}
+
+.menu img {
+    display: block;
+    width: 100%;
 }
 
 @media (max-width: 768px) {
     header .menu {
         display: block;
-        float: right;
         padding: 10px;
+        margin-left: auto;
+    }
+
+    header nav {
+        position: static;
     }
 
     header nav ul {
@@ -110,12 +122,21 @@ footer {
 
     header nav ul.active {
         position: absolute;
-        display: block;
-        background: var(--color-navigation);
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background-color: var(--color-navigation);
         width: 100%;
         left: 0;
-        top: 79px;
+        top: 100%;
         z-index: 100;
+        padding: 10px 0;
+        box-sizing: border-box;
+    }
+
+    header nav li {
+        width: 100%;
     }
 
     header nav li a {

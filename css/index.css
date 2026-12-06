@@ -8,26 +8,29 @@ main {
 }
 
 /*Tagline*/
-#tagline{
-	display: block;
-	float: right;
-}
-#tagline p{
-	font-family: italiana;
-	font-size: 50px;
-	margin: 0px;		
+#tagline {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 500px;
+    padding: 40px 8.5%;
+    box-sizing: border-box;
 }
 
-.tag_box{
-	display: flex;
-	justify-content: center;
-	background: rgba(255, 255, 255, 0.76);
-	padding: 99px;
-	margin-top: 96px;
-	margin-right:100px ;
-	width: 435px;
-	border-radius: 20px;
-	overflow: hidden;
+#tagline p {
+    font-family: Italiana, serif;
+    font-size: clamp(32px, 4vw, 50px);
+    margin: 0;
+}
+
+.tag_box {
+    background: rgba(255, 255, 255, 0.76);
+    padding: clamp(30px, 6vw, 99px);
+    width: 100%;
+    max-width: 633px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    text-align: center;
 }
 
 /*Introduction*/
@@ -36,7 +39,6 @@ main {
 	padding: 1px;
 	background: rgba(255, 255, 255, 0.22);
 	min-height: 628px;
-	margin-top: 500px;
 	
 }
 
@@ -75,13 +77,6 @@ main {
 	margin-top: 20px;
 }
 
-.menu{
-	display: none;
-	width:40px;
-	cursor:pointer;
-}
-
-
 /*Media Queries*/
 
 @media(max-width:1067px){
@@ -119,20 +114,11 @@ main {
 
 @media(max-width:768px){
 
-	#tagline{
-		margin-left: 0px;
-	}
-
-	#tagline p{
-		margin: 100px auto;
-	}
-
-	.tag_box{
-		width: auto;
-		padding: 0px;
-		margin-right: 0px;
-		border-radius: 0px;
-	}
+    #tagline {
+        justify-content: center;
+        min-height: 400px;
+        padding: 20px;
+    }
 
 	.intro_box{
 		margin-left: auto;

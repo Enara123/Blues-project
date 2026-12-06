@@ -50,12 +50,6 @@ main{
 	max-width: 512px;
 }
 
-.menu{
-	display: none;
-	width:40px;
-	cursor:pointer;
-}
-
 @media(max-width:1000px){
 
 	#about{
